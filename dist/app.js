@@ -165,11 +165,11 @@ const MESSAGE_TEMPLATES = {
     label: 'Cupom + Botão (Imagem)',
     body: 'Ótima notícia {{nome}}! Preparamos um presente especial para o seu jantar hoje. 🍔\n\nSentimos sua falta no Samukas! Liberamos o cupom SMK15 para você aproveitar 15% de desconto no seu próximo pedido.\n\nVálido por tempo limitado. Toque no botão abaixo para fazer seu pedido!',
     image: 'https://mnoknmzkmqbkbyobjzuh.supabase.co/storage/v1/object/public/visi-marketing/samukas_burguer.jpeg',
-    button: { text: 'Aproveitar Agora', url: 'https://samukasburger.saipos.com/home' }
+    button: { text: 'Aproveitar Agora', url: 'https://samukas.com.br' }
   },
   cupom_15: {
     label: 'Cupom 15 (Texto Simples)',
-    body: 'Ótima noticia {{nome}}!! 15% OFF no seu pedido hoje! 🍔 \n\nVocê já provou o Samukas e a gente quer te ver de volta.\n\nUse o cupom SMK15 e garante seu desconto agora.\n\n👉 https://samukasburger.saipos.com/home\n\nCorre, é por tempo limitado! ⏳'
+    body: 'Ótima noticia {{nome}}!! 15% OFF no seu pedido hoje! 🍔 \n\nVocê já provou o Samukas e a gente quer te ver de volta.\n\nUse o cupom SMK15 e garante seu desconto agora.\n\n👉 https://samukas.com.br\n\nCorre, é por tempo limitado! ⏳'
   }
 };
 
